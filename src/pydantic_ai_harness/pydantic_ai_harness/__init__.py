@@ -85,6 +85,7 @@ if TYPE_CHECKING:
     from .permissions import Permissions
     from .pgtask import PGTaskDurability
     from .pixeltable import Pixeltable
+    from .plan_mode import DEFAULT_PLAN_MODE_INSTRUCTIONS, PlanMode
     from .planning import Planning
     from .posthog import PostHog
     from .prefect import PrefectDurability
@@ -152,6 +153,7 @@ __all__ = [
     'ConversationSearch',
     'ConvertFiles',
     'DEFAULT_CROSS_MODEL_NOTICE',
+    'DEFAULT_PLAN_MODE_INSTRUCTIONS',
     'DEFAULT_REFINE_OUTPUT_INSTRUCTIONS',
     'DEFAULT_REQUIRE_VERIFICATION_INSTRUCTIONS',
     'DEFAULT_RESEARCHER_INSTRUCTIONS',
@@ -206,6 +208,7 @@ __all__ = [
     'Peers',
     'Permissions',
     'Pixeltable',
+    'PlanMode',
     'Planning',
     'PostHog',
     'PrefectDurability',
@@ -298,6 +301,7 @@ _LAZY_EXPORTS = {
     'DBOSDurability': 'dbos',
     'DeduplicateFileReads': 'compaction',
     'DEFAULT_CROSS_MODEL_NOTICE': 'label_cross_model_history',
+    'DEFAULT_PLAN_MODE_INSTRUCTIONS': 'plan_mode',
     'DEFAULT_REFINE_OUTPUT_INSTRUCTIONS': 'refine_output',
     'DEFAULT_REQUIRE_VERIFICATION_INSTRUCTIONS': 'require_verification',
     'DEFAULT_RESEARCHER_INSTRUCTIONS': 'researcher',
@@ -345,6 +349,7 @@ _LAZY_EXPORTS = {
     'Peers': 'peers',
     'Permissions': 'permissions',
     'Pixeltable': 'pixeltable',
+    'PlanMode': 'plan_mode',
     'Planning': 'planning',
     'PostHog': 'posthog',
     'PrefectDurability': 'prefect',
